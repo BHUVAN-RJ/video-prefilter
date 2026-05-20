@@ -12,3 +12,5 @@ report.html
 *.thumb.jpg
 _raw_*.mp4
 _probe*.mp4
+.DS_Store
+*.webm

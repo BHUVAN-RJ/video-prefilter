@@ -1,14 +1,26 @@
 # Sample clips
 
-This folder is meant to hold three small demo videos (each under 2 MB):
+Three demo videos (**60 seconds** each, spec filenames):
 
-| File | Expected content |
-|------|------------------|
-| `static_talking_head.mp4` | Webcam-style talking head (mid score) |
-| `nature_b_roll.mp4` | Outdoor B-roll with camera movement (highest score) |
-| `surveillance_static.mp4` | Locked-off camera, minimal motion (lowest score) |
+| File | Content | Expected score |
+|------|---------|----------------|
+| `nature_b_roll.mp4` | Ocean waves + wave sound | Highest |
+| `static_talking_head.mp4` | Person talking to camera | Middle |
+| `surveillance_static.mp4` | CCTV-style fixed shot + ambient hum | Lowest |
 
-Bundled clips are created by `download.sh` (Pexels, trimmed to 5s / 480p).
+## Download / refresh
+
+```bash
+./download.sh
+```
+
+Requires **yt-dlp**, **ffmpeg**, and network access (~2–5 minutes; downloads real A/V from YouTube).
+
+```bash
+brew install yt-dlp ffmpeg   # macOS
+```
+
+Clips are larger than the original 5s spec (~5–15 MB each) so local scoring runs take longer.
 
 ## Quick demo
 
@@ -16,11 +28,3 @@ Bundled clips are created by `download.sh` (Pexels, trimmed to 5s / 480p).
 video-prefilter run --input samples/ --output ./out
 open ./out/report.html
 ```
-
-## Download / refresh clips
-
-```bash
-./download.sh
-```
-
-This fetches the three bundled samples plus a few extra Pexels clips for larger demos. Requires `curl`, `ffmpeg`, and network access.
