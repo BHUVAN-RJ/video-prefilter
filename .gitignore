@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+prefilter-output/
+out/
+report.html
+*.thumb.jpg
+_raw_*.mp4
+_probe*.mp4

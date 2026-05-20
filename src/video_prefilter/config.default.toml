@@ -1,0 +1,14 @@
+[weights]
+audio_rms = 0.30
+optical_flow = 0.30
+scene_cuts = 0.15
+sharpness = 0.25
+
+[thresholds]
+silence_threshold_rms = 0.01
+motion_saturation = 5.0
+sharpness_saturation = 200.0
+motion_low_threshold = 0.3
+cuts_per_minute_peak = 5.0
+cuts_per_minute_floor = 0.0
+cuts_per_minute_ceiling = 60.0

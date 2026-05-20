@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-prefilter"
+version = "0.1.0"
+description = "Cheap content-density pre-filter for video datasets"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Bhuvan RJ" }]
+dependencies = [
+    "numpy==2.2.5",
+    "opencv-python-headless==4.10.0.84",
+    "scenedetect[opencv]==0.6.5.2",
+    "tqdm==4.67.1",
+    "Jinja2==3.1.6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5"]
+
+[project.scripts]
+video-prefilter = "video_prefilter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+video_prefilter = ["config.default.toml", "templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
