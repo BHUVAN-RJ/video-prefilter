@@ -1,3 +1,7 @@
+# Local build spec (lives in parent repo folder; do not publish)
+video-prefilter-SPEC.md
+*-SPEC.md
+
 __pycache__/
 *.py[cod]
 .pytest_cache/
